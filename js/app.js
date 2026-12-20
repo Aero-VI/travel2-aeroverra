@@ -2004,7 +2004,7 @@ function setupSearch() {
 async function init() {
     try {
         const [tripsRes, eventsRes] = await Promise.all([
-            fetch('data/trips.json?h=0846cc67'),
+            fetch('data/trips.json?h=9478e020'),
             fetch('data/events.json?h=8b386601')
         ]);
         tripsData = await tripsRes.json();
